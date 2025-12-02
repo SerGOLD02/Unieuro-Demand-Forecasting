@@ -1,0 +1,20 @@
+NOTE: ACTUAL DATA FILES ARE NOT INCLUDED DUE TO NON-DISCLOSURE AGREEMENT (NDA).
+
+The code expects the following CSV files in this directory:
+
+1. PRODUCT REGISTRY (ANAGRAFICHE)
+- anagrafica_prodotti_training.csv  (Training set for product details)
+- anagrafica_prodotti_test.csv      (Test set for product details)
+
+2. TECHNICAL FEATURES (EXTERNAL SOURCES)
+- gfk_caratteristiche_training.csv  (GFK technical data - Train)
+- gfk_caratteristiche_test.csv      (GFK technical data - Test)
+- icecat_caratteristiche_training.csv (Icecat technical data - Train)
+- icecat_caratteristiche_test.csv     (Icecat technical data - Test)
+
+3. BUSINESS INFO
+- informazioni_business_training.csv (Pricing, margins, etc. - Train)
+- informazioni_business_test.csv     (Pricing, margins, etc. - Test)
+
+4. TARGET VARIABLE
+- risultati_annomese_training.csv   (Historical sell-out data)
